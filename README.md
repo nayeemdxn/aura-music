@@ -10,7 +10,7 @@ A premium maroon-glass music player for Android. Sign in once and your own libra
 
 <a href="https://github.com/nayeemdxn/aura-music/releases/latest/download/aura-music.apk"><img src="https://img.shields.io/badge/Download-AURA%20Music-8e0e32?style=for-the-badge" alt="Download AURA Music"></a>
 
-**Current version: 2.14.0** · Free · Android
+**Current version: 2.14.1** · Free · Android
 
 <img src="screenshot-home.jpg" alt="AURA Music home screen" width="280"> <img src="screenshot-about.jpg" alt="AURA Music About screen" width="280">
 
@@ -55,6 +55,6 @@ Updates are published only by the developer. When a new version is released, AUR
 
 ## About the developer
 
-**Nayeem Uddin** — Senior Programmer of Computerized Numerical Control and G-code expert, and Mobile and Web App Developer. Independent Design Studio.
+**Developed by Dev Nayeem** — Senior Programmer of Computerized Numerical Control and G-code expert, and Mobile and Web App Developer. 
 
 [www.tlevion.com](https://www.tlevion.com)
