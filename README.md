@@ -61,6 +61,8 @@ Updates are published only by the developer. When a new version is released, AUR
 
 ## Connect
 
-- Facebook: [@muhammadnayeemuddin](https://www.facebook.com/muhammadnayeemuddin)
-- TikTok: [@muhammad__nayeem](https://www.tiktok.com/@muhammad__nayeem)
-- Instagram: [@hay_nayeem](https://www.instagram.com/hay_nayeem)
+<a href="https://wa.me/8801806110891"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp" width="22" height="22"></a> [WhatsApp](https://wa.me/8801806110891) ·
+<a href="mailto:nayeemh5629@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="22" height="22"></a> [Gmail](mailto:nayeemh5629@gmail.com) ·
+<a href="https://www.facebook.com/muhammadnayeemuddin"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="22" height="22"></a> [Facebook](https://www.facebook.com/muhammadnayeemuddin) ·
+<a href="https://www.tiktok.com/@muhammad__nayeem"><img src="https://cdn.simpleicons.org/tiktok/FF0050" alt="TikTok" width="22" height="22"></a> [TikTok](https://www.tiktok.com/@muhammad__nayeem) ·
+<a href="https://www.instagram.com/hay_nayeem"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="22" height="22"></a> [Instagram](https://www.instagram.com/hay_nayeem)
