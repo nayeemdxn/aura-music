@@ -3,11 +3,11 @@
 Official safety information issued by the developer. Verify before you install.
 
 - **App:** AURA Music
-- **Version:** 2.14.5 (versionCode 96)
+- **Version:** 2.14.6 (versionCode 97)
 - **Developed by Dev Nayeem** — www.tlevion.com
 - **Official page:** https://nayeemdxn.github.io/aura-music/
 - **Official download:** https://github.com/nayeemdxn/aura-music/releases/latest/download/aura-music.apk
-- **APK SHA-256:** `ee1b44184f9fbab03c287acdbf854e811ae06d980d6838a803b6eca3636db75c`
+- **APK SHA-256:** `1b62a9efd6335c9e214b26346b4828e28c5cc9a8ad0a0ef905dfdf9cac1e7117`
 
 ## Safety points
 
