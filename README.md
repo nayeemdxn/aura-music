@@ -10,7 +10,7 @@ A premium maroon-glass music player for Android. Sign in once and your own libra
 
 <a href="https://github.com/nayeemdxn/aura-music/releases/latest/download/aura-music.apk"><img src="https://img.shields.io/badge/Download-AURA%20Music-8e0e32?style=for-the-badge" alt="Download AURA Music"></a>
 
-**Current version: 2.14.4** · Free · Android
+**Current version: 2.14.5** · Free · Android
 
 <img src="screenshot-home.jpg" alt="AURA Music home screen" width="280"> <img src="screenshot-about.jpg" alt="AURA Music About screen" width="280">
 
@@ -61,8 +61,8 @@ Updates are published only by the developer. When a new version is released, AUR
 
 ## Connect
 
-<a href="https://wa.me/8801806110891"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp" width="22" height="22"></a> [WhatsApp](https://wa.me/8801806110891) ·
-<a href="mailto:nayeemh5629@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="22" height="22"></a> [Gmail](mailto:nayeemh5629@gmail.com) ·
-<a href="https://www.facebook.com/muhammadnayeemuddin"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="22" height="22"></a> [Facebook](https://www.facebook.com/muhammadnayeemuddin) ·
-<a href="https://www.tiktok.com/@muhammad__nayeem"><img src="https://cdn.simpleicons.org/tiktok/FF0050" alt="TikTok" width="22" height="22"></a> [TikTok](https://www.tiktok.com/@muhammad__nayeem) ·
-<a href="https://www.instagram.com/hay_nayeem"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="22" height="22"></a> [Instagram](https://www.instagram.com/hay_nayeem)
+<a href="https://wa.me/16137070221"><img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp" width="34" height="34"></a> ·
+<a href="mailto:nayeemh5629@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="34" height="34"></a> ·
+<a href="https://www.facebook.com/muhammadnayeemuddin"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="34" height="34"></a> ·
+<a href="https://www.tiktok.com/@muhammad__nayeem"><img src="https://cdn.simpleicons.org/tiktok/FF0050" alt="TikTok" width="34" height="34"></a> ·
+<a href="https://www.instagram.com/hay_nayeem"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="34" height="34"></a>
