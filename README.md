@@ -58,3 +58,9 @@ Updates are published only by the developer. When a new version is released, AUR
 **Developed by Dev Nayeem** — Senior Programmer of Computerized Numerical Control and G-code expert, and Mobile and Web App Developer. 
 
 [www.tlevion.com](https://www.tlevion.com)
+
+## Connect
+
+- Facebook: [@muhammadnayeemuddin](https://www.facebook.com/muhammadnayeemuddin)
+- TikTok: [@muhammad__nayeem](https://www.tiktok.com/@muhammad__nayeem)
+- Instagram: [@hay_nayeem](https://www.instagram.com/hay_nayeem)
